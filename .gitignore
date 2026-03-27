@@ -1,0 +1,6 @@
+.env
+output/
+__pycache__/
+*.pyc
+wechat_config.json
+.DS_Store
